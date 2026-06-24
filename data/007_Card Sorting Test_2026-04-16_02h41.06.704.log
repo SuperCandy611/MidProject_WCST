@@ -1,0 +1,47 @@
+22.5451 	INFO 	Loaded monitor calibration from ['2025_03_17 13:13']
+25.0987 	EXP 	Created window1 = Window(allowGUI=True, allowStencil=False, autoLog=True, backendConf=UNKNOWN, backgroundFit=<method-wrapper '__getattribute__' of attributeSetter object at 0x0000021EBB119160>, backgroundImage=<method-wrapper '__getattribute__' of attributeSetter object at 0x0000021EBB119100>, bitsMode=UNKNOWN, blendMode='avg', bpc=(8, 8, 8), color=array([0, 0, 0]), colorSpace='rgb', depthBits=8, fullscr=False, gamma=None, gammaErrorPolicy='raise', infoMsg=UNKNOWN, lms=UNKNOWN, monitor=<psychopy.monitors.calibTools.Monitor object at 0x0000021EBB1F45B0>, multiSample=False, name='window1', numSamples=2, pos=[560.0, 240.0], screen=0, size=array([800, 600]), stencilBits=0, stereo=False, title='PsychoPy', units='height', useFBO=True, useRetina=False, viewOri=0.0, viewPos=None, viewScale=None, waitBlanking=True, winType='pyglet')
+25.0989 	EXP 	window1: backgroundImage = ''
+25.0989 	EXP 	window1: backgroundFit = 'none'
+25.1674 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+25.1713 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+25.1764 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+25.1820 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+25.1877 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+25.1940 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+25.1993 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+25.2033 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+25.2068 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+25.2106 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+25.2156 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+25.2206 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+25.2247 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+25.2292 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+25.2336 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+25.2387 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+25.2439 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+25.2483 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+25.2529 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+25.2578 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+25.2631 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+25.2682 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+25.2728 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+25.2783 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+25.2831 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+25.2876 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+25.2932 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+25.2969 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+25.3012 	DEBUG 	Uploading Texture Font fontname to graphics card
+25.3190 	DEBUG 	Upload of Texture Font fontname complete
+25.3604 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+25.3657 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+25.3665 	DEBUG 	Uploading Texture Font fontname to graphics card
+25.3789 	DEBUG 	Upload of Texture Font fontname complete
+25.5060 	WARNING 	launchHubServer: If using the iohub mouse or eyetracker devices, fullScr should be True.
+35.5616 	INFO 	keyboard.Keyboard is using iohub backend.
+35.5617 	INFO 	keyboard.Keyboard is using iohub backend.
+35.5618 	EXP 	Card Sorting Test: status = STARTED
+36.6086 	EXP 	Created text_norm = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Microsoft JhengHei', fontFiles=[], height=0.1, italic=False, languageStyle='LTR', name='text_norm', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text=str(...), units='norm', win=Window(...), wrapWidth=1.8)
+36.6120 	DEPRECATION 	Couldn't find image C:/Users/Candy/Downloads/R1.png; check path? (tried: C:\Users\Candy\Downloads\R1.png)
+36.7195 	DEBUG 	Saving data for Card Sorting Test ExperimentHandler
+36.7317 	INFO 	saved data to D:\期中實驗_WCST\data/007_Card Sorting Test_2026-04-16_02h41.06.704.psydat
+36.7369 	INFO 	saved data to 'D:\\期中實驗_WCST\\data/007_Card Sorting Test_2026-04-16_02h41.06.704.csv'

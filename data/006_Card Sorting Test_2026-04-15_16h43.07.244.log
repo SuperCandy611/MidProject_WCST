@@ -1,0 +1,75 @@
+4.6229 	INFO 	Loaded monitor calibration from ['2025_08_14 16:20']
+4.8329 	EXP 	Created window1 = Window(allowGUI=True, allowStencil=False, autoLog=True, backendConf=UNKNOWN, backgroundFit=<method-wrapper '__getattribute__' of attributeSetter object at 0x0000028CEF372550>, backgroundImage=<method-wrapper '__getattribute__' of attributeSetter object at 0x0000028CEF3724F0>, bitsMode=UNKNOWN, blendMode='avg', bpc=(8, 8, 8), color=array([0, 0, 0]), colorSpace='rgb', depthBits=8, fullscr=False, gamma=None, gammaErrorPolicy='raise', infoMsg=UNKNOWN, lms=UNKNOWN, monitor=<psychopy.monitors.calibTools.Monitor object at 0x0000028CEF3B0970>, multiSample=False, name='window1', numSamples=2, pos=[880.0, 420.0], screen=0, size=array([800, 600]), stencilBits=0, stereo=False, title='PsychoPy', units='height', useFBO=True, useRetina=False, viewOri=0.0, viewPos=None, viewScale=None, waitBlanking=True, winType='pyglet')
+4.8329 	EXP 	window1: backgroundImage = ''
+4.8330 	EXP 	window1: backgroundFit = 'none'
+4.8384 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8391 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8401 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8412 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8424 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8434 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8445 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8453 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8461 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8468 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8479 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8491 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8499 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8508 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8517 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8528 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8538 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8546 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8555 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8565 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8576 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8585 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8594 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8604 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8613 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8622 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8632 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8645 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8647 	DEBUG 	Uploading Texture Font fontname to graphics card
+4.8666 	DEBUG 	Upload of Texture Font fontname complete
+4.8707 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8717 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8719 	DEBUG 	Uploading Texture Font fontname to graphics card
+4.8723 	DEBUG 	Upload of Texture Font fontname complete
+4.8825 	WARNING 	launchHubServer: If using the iohub mouse or eyetracker devices, fullScr should be True.
+6.9051 	INFO 	keyboard.Keyboard is using iohub backend.
+6.9052 	INFO 	keyboard.Keyboard is using iohub backend.
+6.9052 	INFO 	keyboard.Keyboard is using iohub backend.
+6.9052 	EXP 	Card Sorting Test: status = STARTED
+6.9784 	EXP 	Created text_norm = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Microsoft JhengHei', fontFiles=[], height=0.1, italic=False, languageStyle='LTR', name='text_norm', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text=str(...), units='norm', win=Window(...), wrapWidth=1.8)
+7.0775 	EXP 	Created Pile1 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-1.0, draggable=False, flipHoriz=False, flipVert=False, image='C:/Users/Candy/Downloads/R1.png', interpolate=True, mask=None, maskParams=None, name='Pile1', opacity=1, ori=0.0, pos=array([-0.5,  0.2]), size=array([0.25, 0.25]), texRes=128.0, units='height', win=Window(...))
+7.1730 	EXP 	Created Pile2 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-2.0, draggable=False, flipHoriz=False, flipVert=False, image='G2.png', interpolate=True, mask=None, maskParams=None, name='Pile2', opacity=1, ori=0.0, pos=array([-0.15,  0.2 ]), size=array([0.25, 0.25]), texRes=128.0, units='height', win=Window(...))
+7.2579 	EXP 	Created Pile3 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-3.0, draggable=False, flipHoriz=False, flipVert=False, image='Y3.png', interpolate=True, mask=None, maskParams=None, name='Pile3', opacity=1, ori=0.0, pos=array([0.15, 0.2 ]), size=array([0.25, 0.25]), texRes=128.0, units='height', win=Window(...))
+7.3526 	EXP 	Created Pile4 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-4.0, draggable=False, flipHoriz=False, flipVert=False, image='B4.png', interpolate=True, mask=None, maskParams=None, name='Pile4', opacity=1, ori=0.0, pos=array([0.5, 0.2]), size=array([0.25, 0.25]), texRes=128.0, units='height', win=Window(...))
+7.3577 	EXP 	Created Card_to_Sort = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-6.0, draggable=False, flipHoriz=False, flipVert=False, image='default.png', interpolate=True, mask=None, maskParams=None, name='Card_to_Sort', opacity=1, ori=0.0, pos=array([ 0. , -0.2]), size=array([0.25, 0.25]), texRes=128.0, units='height', win=Window(...))
+7.4499 	EXP 	Created Pile1_2 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-1.0, draggable=False, flipHoriz=False, flipVert=False, image='C:/Users/Candy/Downloads/R1.png', interpolate=True, mask=None, maskParams=None, name='Pile1_2', opacity=1, ori=0.0, pos=array([-0.5,  0.2]), size=array([0.25, 0.25]), texRes=128.0, units='height', win=Window(...))
+7.5462 	EXP 	Created Pile2_2 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-2.0, draggable=False, flipHoriz=False, flipVert=False, image='G2.png', interpolate=True, mask=None, maskParams=None, name='Pile2_2', opacity=1, ori=0.0, pos=array([-0.15,  0.2 ]), size=array([0.25, 0.25]), texRes=128.0, units='height', win=Window(...))
+7.6306 	EXP 	Created Pile3_2 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-3.0, draggable=False, flipHoriz=False, flipVert=False, image='Y3.png', interpolate=True, mask=None, maskParams=None, name='Pile3_2', opacity=1, ori=0.0, pos=array([0.15, 0.2 ]), size=array([0.25, 0.25]), texRes=128.0, units='height', win=Window(...))
+7.7240 	EXP 	Created Pile4_2 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-4.0, draggable=False, flipHoriz=False, flipVert=False, image='B4.png', interpolate=True, mask=None, maskParams=None, name='Pile4_2', opacity=1, ori=0.0, pos=array([0.5, 0.2]), size=array([0.25, 0.25]), texRes=128.0, units='height', win=Window(...))
+7.7285 	EXP 	Created Card_to_Sort_2 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-5.0, draggable=False, flipHoriz=False, flipVert=False, image='default.png', interpolate=True, mask=None, maskParams=None, name='Card_to_Sort_2', opacity=1, ori=0.0, pos=array([ 0. , -0.2]), size=array([0.25, 0.25]), texRes=128.0, units='height', win=Window(...))
+7.7289 	EXP 	Created text = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-6.0, draggable=False, flipHoriz=False, flipVert=False, font='Microsoft JhengHei', fontFiles=[], height=0.05, italic=False, languageStyle='LTR', name='text', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1)
+7.7333 	EXP 	Created text_norm_2 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Microsoft JhengHei', fontFiles=[], height=0.1, italic=False, languageStyle='LTR', name='text_norm_2', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='辛苦啦！\n記得領取受試者費。', units='norm', win=Window(...), wrapWidth=1.8)
+0.1680 	INFO 	Keyboard events cleared
+0.1678 	EXP 	text_norm: autoDraw = True
+1.1706 	DATA 	Mouse: Left button down, pos=(230,375)
+1.2887 	DATA 	Mouse:  Left button up, pos=(230,375)
+1.9273 	DEBUG 	Read excel file with openpyxl: WSCS_condition_list.xlsx
+1.9291 	EXP 	Imported WSCS_condition_list.xlsx as conditions, 64 conditions, 4 params
+1.9295 	EXP 	New trial (rep=0, index=0): <Trial 0 (0 in rep 0) data={'Drawn_Card_Color': 'Blue', 'Drawn_Card_Shape': 'Circle', 'Drawn_Card_Count': 3, 'Choice_img': 'imgs/b_c_3.png', 'thisN': 0, 'thisTrialN': 0, 'thisRepN': 0}>
+2.0302 	DATA 	KeyPress:  
+2.0356 	EXP 	text_norm: autoDraw = False
+2.0356 	EXP 	Card_to_Sort: image = 'imgs/b_c_3.png'
+2.0356 	EXP 	Pile1: autoDraw = True
+2.0356 	EXP 	Pile2: autoDraw = True
+2.0356 	EXP 	Pile3: autoDraw = True
+2.0356 	EXP 	Pile4: autoDraw = True
+2.0356 	EXP 	Card_to_Sort: autoDraw = True
+8.9092 	DATA 	Mouse: Left button down, pos=(661,412)
+8.9225 	DEBUG 	Saving data for Card Sorting Test ExperimentHandler
+8.9237 	INFO 	saved data to C:\Users\Candy\Downloads\data/006_Card Sorting Test_2026-04-15_16h43.07.244.psydat
+8.9246 	INFO 	saved data to 'C:\\Users\\Candy\\Downloads\\data/006_Card Sorting Test_2026-04-15_16h43.07.244.csv'

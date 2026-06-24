@@ -1,0 +1,379 @@
+14.6192 	INFO 	Loaded monitor calibration from ['2025_03_17 13:13']
+16.6035 	EXP 	Created window1 = Window(allowGUI=True, allowStencil=False, autoLog=True, backendConf=UNKNOWN, backgroundFit=<method-wrapper '__getattribute__' of attributeSetter object at 0x000001C71962C0D0>, backgroundImage=<method-wrapper '__getattribute__' of attributeSetter object at 0x000001C71962C070>, bitsMode=UNKNOWN, blendMode='avg', bpc=(8, 8, 8), color=array([0, 0, 0]), colorSpace='rgb', depthBits=8, fullscr=False, gamma=None, gammaErrorPolicy='raise', infoMsg=UNKNOWN, lms=UNKNOWN, monitor=<psychopy.monitors.calibTools.Monitor object at 0x000001C719754520>, multiSample=False, name='window1', numSamples=2, pos=[560.0, 240.0], screen=0, size=array([800, 600]), stencilBits=0, stereo=False, title='PsychoPy', units='height', useFBO=True, useRetina=False, viewOri=0.0, viewPos=None, viewScale=None, waitBlanking=True, winType='pyglet')
+16.6037 	EXP 	window1: backgroundImage = ''
+16.6037 	EXP 	window1: backgroundFit = 'none'
+16.6442 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+16.6477 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+16.6518 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+16.6571 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+16.6615 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+16.6669 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+16.6717 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+16.6746 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+16.6770 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+16.6794 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+16.6830 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+16.6868 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+16.6897 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+16.6930 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+16.6962 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+16.6999 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+16.7040 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+16.7081 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+16.7124 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+16.7162 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+16.7205 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+16.7250 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+16.7289 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+16.7331 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+16.7369 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+16.7409 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+16.7454 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+16.7487 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+16.7494 	DEBUG 	Uploading Texture Font fontname to graphics card
+16.7622 	DEBUG 	Upload of Texture Font fontname complete
+16.7979 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+16.8034 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+16.8045 	DEBUG 	Uploading Texture Font fontname to graphics card
+16.8185 	DEBUG 	Upload of Texture Font fontname complete
+16.8713 	WARNING 	launchHubServer: If using the iohub mouse or eyetracker devices, fullScr should be True.
+24.8882 	INFO 	keyboard.Keyboard is using iohub backend.
+24.8883 	INFO 	keyboard.Keyboard is using iohub backend.
+24.8884 	EXP 	Card Sorting Test: status = STARTED
+25.2776 	EXP 	Created text_norm = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Microsoft JhengHei', fontFiles=[], height=0.1, italic=False, languageStyle='LTR', name='text_norm', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text=str(...), units='norm', win=Window(...), wrapWidth=1.8)
+25.3834 	EXP 	Created Pile1 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-1.0, draggable=False, flipHoriz=False, flipVert=False, image='R1.png', interpolate=True, mask=None, maskParams=None, name='Pile1', opacity=1, ori=0.0, pos=array([-0.5,  0.2]), size=array([0.25, 0.25]), texRes=128.0, units='height', win=Window(...))
+25.4647 	EXP 	Created Pile2 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-2.0, draggable=False, flipHoriz=False, flipVert=False, image='G2.png', interpolate=True, mask=None, maskParams=None, name='Pile2', opacity=1, ori=0.0, pos=array([-0.15,  0.2 ]), size=array([0.25, 0.25]), texRes=128.0, units='height', win=Window(...))
+25.5205 	EXP 	Created Pile3 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-3.0, draggable=False, flipHoriz=False, flipVert=False, image='Y3.png', interpolate=True, mask=None, maskParams=None, name='Pile3', opacity=1, ori=0.0, pos=array([0.15, 0.2 ]), size=array([0.25, 0.25]), texRes=128.0, units='height', win=Window(...))
+25.6158 	EXP 	Created Pile4 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-4.0, draggable=False, flipHoriz=False, flipVert=False, image='B4.png', interpolate=True, mask=None, maskParams=None, name='Pile4', opacity=1, ori=0.0, pos=array([0.5, 0.2]), size=array([0.25, 0.25]), texRes=128.0, units='height', win=Window(...))
+25.6258 	EXP 	Created Card_to_Sort = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-6.0, draggable=False, flipHoriz=False, flipVert=False, image='default.png', interpolate=True, mask=None, maskParams=None, name='Card_to_Sort', opacity=1, ori=0.0, pos=array([ 0. , -0.2]), size=array([0.25, 0.25]), texRes=128.0, units='height', win=Window(...))
+25.7255 	EXP 	Created Pile1_2 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, image='R1.png', interpolate=True, mask=None, maskParams=None, name='Pile1_2', opacity=1, ori=0.0, pos=array([-0.5,  0.2]), size=array([0.25, 0.25]), texRes=128.0, units='height', win=Window(...))
+25.8234 	EXP 	Created Pile2_2 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-1.0, draggable=False, flipHoriz=False, flipVert=False, image='G2.png', interpolate=True, mask=None, maskParams=None, name='Pile2_2', opacity=1, ori=0.0, pos=array([-0.15,  0.2 ]), size=array([0.25, 0.25]), texRes=128.0, units='height', win=Window(...))
+25.8895 	EXP 	Created Pile3_2 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-2.0, draggable=False, flipHoriz=False, flipVert=False, image='Y3.png', interpolate=True, mask=None, maskParams=None, name='Pile3_2', opacity=1, ori=0.0, pos=array([0.15, 0.2 ]), size=array([0.25, 0.25]), texRes=128.0, units='height', win=Window(...))
+25.9844 	EXP 	Created Pile4_2 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-3.0, draggable=False, flipHoriz=False, flipVert=False, image='B4.png', interpolate=True, mask=None, maskParams=None, name='Pile4_2', opacity=1, ori=0.0, pos=array([0.5, 0.2]), size=array([0.25, 0.25]), texRes=128.0, units='height', win=Window(...))
+25.9968 	EXP 	Created Card_to_Sort_2 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-4.0, draggable=False, flipHoriz=False, flipVert=False, image='default.png', interpolate=True, mask=None, maskParams=None, name='Card_to_Sort_2', opacity=1, ori=0.0, pos=array([ 0. , -0.2]), size=array([0.25, 0.25]), texRes=128.0, units='height', win=Window(...))
+25.9997 	EXP 	Created text = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-5.0, draggable=False, flipHoriz=False, flipVert=False, font='Microsoft JhengHei', fontFiles=[], height=0.05, italic=False, languageStyle='LTR', name='text', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1)
+26.0390 	EXP 	Created text_norm_2 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Microsoft JhengHei', fontFiles=[], height=0.1, italic=False, languageStyle='LTR', name='text_norm_2', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='辛苦啦！\n記得領取受試者費。', units='norm', win=Window(...), wrapWidth=1.8)
+0.0816 	INFO 	Keyboard events cleared
+0.0808 	EXP 	text_norm: autoDraw = True
+0.8116 	DATA 	Mouse: Left button down, pos=(306,507)
+0.9294 	DATA 	Mouse:  Left button up, pos=(306,507)
+3.3212 	DEBUG 	Read excel file with openpyxl: WSCS_condition_list.xlsx
+3.3280 	EXP 	Imported WSCS_condition_list.xlsx as conditions, 64 conditions, 4 params
+3.3293 	EXP 	New trial (rep=0, index=0): <Trial 0 (0 in rep 0) data={'Drawn_Card_Color': 'Green', 'Drawn_Card_Shape': 'Triangle', 'Drawn_Card_Count': 4, 'Choice_img': 'imgs/g_t_4.png', 'thisN': 0, 'thisTrialN': 0, 'thisRepN': 0}>
+3.5107 	DATA 	Keypress: space
+3.5477 	EXP 	text_norm: autoDraw = False
+3.5477 	EXP 	Card_to_Sort: image = 'imgs/g_t_4.png'
+3.5477 	EXP 	Pile1: autoDraw = True
+3.5477 	EXP 	Pile2: autoDraw = True
+3.5477 	EXP 	Pile3: autoDraw = True
+3.5477 	EXP 	Pile4: autoDraw = True
+3.5477 	EXP 	Card_to_Sort: autoDraw = True
+5.1447 	DATA 	Mouse: Left button down, pos=(72,400)
+5.3241 	DATA 	Mouse:  Left button up, pos=(72,400)
+5.3496 	EXP 	Pile1: autoDraw = False
+5.3496 	EXP 	Pile2: autoDraw = False
+5.3496 	EXP 	Pile3: autoDraw = False
+5.3496 	EXP 	Pile4: autoDraw = False
+5.3496 	EXP 	Card_to_Sort: autoDraw = False
+5.3496 	EXP 	Card_to_Sort_2: image = 'imgs/g_t_4.png'
+5.3496 	EXP 	text: height = 0.05
+5.3496 	EXP 	text: height = 0.05
+5.3496 	EXP 	text: height = 0.05
+5.3496 	EXP 	text: text = '錯誤！'
+5.3496 	EXP 	Pile1_2: autoDraw = True
+5.3496 	EXP 	Pile2_2: autoDraw = True
+5.3496 	EXP 	Pile3_2: autoDraw = True
+5.3496 	EXP 	Pile4_2: autoDraw = True
+5.3496 	EXP 	Card_to_Sort_2: autoDraw = True
+5.3496 	EXP 	text: autoDraw = True
+6.1603 	EXP 	New trial (rep=0, index=1): <Trial 1 (1 in rep 0) data={'Drawn_Card_Color': 'Blue', 'Drawn_Card_Shape': 'Cross', 'Drawn_Card_Count': 3, 'Choice_img': 'imgs/b_x_3.png', 'thisN': 1, 'thisTrialN': 1, 'thisRepN': 0}>
+6.2228 	EXP 	Pile1_2: autoDraw = False
+6.2228 	EXP 	Pile2_2: autoDraw = False
+6.2228 	EXP 	Pile3_2: autoDraw = False
+6.2228 	EXP 	Pile4_2: autoDraw = False
+6.2228 	EXP 	Card_to_Sort_2: autoDraw = False
+6.2228 	EXP 	text: autoDraw = False
+6.2228 	EXP 	Card_to_Sort: image = 'imgs/b_x_3.png'
+6.2228 	EXP 	Pile1: autoDraw = True
+6.2228 	EXP 	Pile2: autoDraw = True
+6.2228 	EXP 	Pile3: autoDraw = True
+6.2228 	EXP 	Pile4: autoDraw = True
+6.2228 	EXP 	Card_to_Sort: autoDraw = True
+8.8111 	DATA 	Mouse: Left button down, pos=(478,412)
+8.8733 	EXP 	Pile1: autoDraw = False
+8.8733 	EXP 	Pile2: autoDraw = False
+8.8733 	EXP 	Pile3: autoDraw = False
+8.8733 	EXP 	Pile4: autoDraw = False
+8.8733 	EXP 	Card_to_Sort: autoDraw = False
+8.8733 	EXP 	Card_to_Sort_2: image = 'imgs/b_x_3.png'
+8.8733 	EXP 	text: text = '錯誤！'
+8.8733 	EXP 	Pile1_2: autoDraw = True
+8.8733 	EXP 	Pile2_2: autoDraw = True
+8.8733 	EXP 	Pile3_2: autoDraw = True
+8.8733 	EXP 	Pile4_2: autoDraw = True
+8.8733 	EXP 	Card_to_Sort_2: autoDraw = True
+8.8733 	EXP 	text: autoDraw = True
+8.8816 	DATA 	Mouse:  Left button up, pos=(478,413)
+9.8271 	EXP 	New trial (rep=0, index=2): <Trial 2 (2 in rep 0) data={'Drawn_Card_Color': 'Red', 'Drawn_Card_Shape': 'Diamond', 'Drawn_Card_Count': 4, 'Choice_img': 'imgs/r_d_4.png', 'thisN': 2, 'thisTrialN': 2, 'thisRepN': 0}>
+9.9233 	EXP 	Pile1_2: autoDraw = False
+9.9233 	EXP 	Pile2_2: autoDraw = False
+9.9233 	EXP 	Pile3_2: autoDraw = False
+9.9233 	EXP 	Pile4_2: autoDraw = False
+9.9233 	EXP 	Card_to_Sort_2: autoDraw = False
+9.9233 	EXP 	text: autoDraw = False
+9.9233 	EXP 	Card_to_Sort: image = 'imgs/r_d_4.png'
+9.9233 	EXP 	Pile1: autoDraw = True
+9.9233 	EXP 	Pile2: autoDraw = True
+9.9233 	EXP 	Pile3: autoDraw = True
+9.9233 	EXP 	Pile4: autoDraw = True
+9.9233 	EXP 	Card_to_Sort: autoDraw = True
+11.6964 	DATA 	Mouse: Left button down, pos=(102,392)
+11.7746 	DATA 	Mouse:  Left button up, pos=(102,393)
+11.7895 	EXP 	Pile1: autoDraw = False
+11.7895 	EXP 	Pile2: autoDraw = False
+11.7895 	EXP 	Pile3: autoDraw = False
+11.7895 	EXP 	Pile4: autoDraw = False
+11.7895 	EXP 	Card_to_Sort: autoDraw = False
+11.7895 	EXP 	Card_to_Sort_2: image = 'imgs/r_d_4.png'
+11.7895 	EXP 	text: height = 0.05
+11.7895 	EXP 	text: height = 0.05
+11.7895 	EXP 	text: height = 0.05
+11.7895 	EXP 	text: text = '正確！'
+11.7895 	EXP 	Pile1_2: autoDraw = True
+11.7895 	EXP 	Pile2_2: autoDraw = True
+11.7895 	EXP 	Pile3_2: autoDraw = True
+11.7895 	EXP 	Pile4_2: autoDraw = True
+11.7895 	EXP 	Card_to_Sort_2: autoDraw = True
+11.7895 	EXP 	text: autoDraw = True
+12.7102 	EXP 	New trial (rep=0, index=3): <Trial 3 (3 in rep 0) data={'Drawn_Card_Color': 'Red', 'Drawn_Card_Shape': 'Circle', 'Drawn_Card_Count': 1, 'Choice_img': 'imgs/r_c_1.png', 'thisN': 3, 'thisTrialN': 3, 'thisRepN': 0}>
+12.7899 	EXP 	Pile1_2: autoDraw = False
+12.7899 	EXP 	Pile2_2: autoDraw = False
+12.7899 	EXP 	Pile3_2: autoDraw = False
+12.7899 	EXP 	Pile4_2: autoDraw = False
+12.7899 	EXP 	Card_to_Sort_2: autoDraw = False
+12.7899 	EXP 	text: autoDraw = False
+12.7899 	EXP 	Card_to_Sort: image = 'imgs/r_c_1.png'
+12.7899 	EXP 	Pile1: autoDraw = True
+12.7899 	EXP 	Pile2: autoDraw = True
+12.7899 	EXP 	Pile3: autoDraw = True
+12.7899 	EXP 	Pile4: autoDraw = True
+12.7899 	EXP 	Card_to_Sort: autoDraw = True
+14.0792 	DATA 	Mouse: Left button down, pos=(666,412)
+14.1735 	EXP 	Pile1: autoDraw = False
+14.1735 	EXP 	Pile2: autoDraw = False
+14.1735 	EXP 	Pile3: autoDraw = False
+14.1735 	EXP 	Pile4: autoDraw = False
+14.1735 	EXP 	Card_to_Sort: autoDraw = False
+14.1735 	EXP 	Card_to_Sort_2: image = 'imgs/r_c_1.png'
+14.1735 	EXP 	text: height = 0.05
+14.1735 	EXP 	text: height = 0.05
+14.1735 	EXP 	text: height = 0.05
+14.1735 	EXP 	text: text = '錯誤！'
+14.1735 	EXP 	Pile1_2: autoDraw = True
+14.1735 	EXP 	Pile2_2: autoDraw = True
+14.1735 	EXP 	Pile3_2: autoDraw = True
+14.1735 	EXP 	Pile4_2: autoDraw = True
+14.1735 	EXP 	Card_to_Sort_2: autoDraw = True
+14.1735 	EXP 	text: autoDraw = True
+14.1813 	DATA 	Mouse:  Left button up, pos=(666,412)
+15.0937 	EXP 	New trial (rep=0, index=4): <Trial 4 (4 in rep 0) data={'Drawn_Card_Color': 'Red', 'Drawn_Card_Shape': 'Triangle', 'Drawn_Card_Count': 1, 'Choice_img': 'imgs/r_t_1.png', 'thisN': 4, 'thisTrialN': 4, 'thisRepN': 0}>
+15.1732 	EXP 	Pile1_2: autoDraw = False
+15.1732 	EXP 	Pile2_2: autoDraw = False
+15.1732 	EXP 	Pile3_2: autoDraw = False
+15.1732 	EXP 	Pile4_2: autoDraw = False
+15.1732 	EXP 	Card_to_Sort_2: autoDraw = False
+15.1732 	EXP 	text: autoDraw = False
+15.1732 	EXP 	Card_to_Sort: image = 'imgs/r_t_1.png'
+15.1732 	EXP 	Pile1: autoDraw = True
+15.1732 	EXP 	Pile2: autoDraw = True
+15.1732 	EXP 	Pile3: autoDraw = True
+15.1732 	EXP 	Pile4: autoDraw = True
+15.1732 	EXP 	Card_to_Sort: autoDraw = True
+16.1302 	DATA 	Mouse: Left button down, pos=(124,388)
+16.2153 	DATA 	Mouse:  Left button up, pos=(124,389)
+16.2401 	EXP 	Pile1: autoDraw = False
+16.2401 	EXP 	Pile2: autoDraw = False
+16.2401 	EXP 	Pile3: autoDraw = False
+16.2401 	EXP 	Pile4: autoDraw = False
+16.2401 	EXP 	Card_to_Sort: autoDraw = False
+16.2401 	EXP 	Card_to_Sort_2: image = 'imgs/r_t_1.png'
+16.2401 	EXP 	text: height = 0.05
+16.2401 	EXP 	text: height = 0.05
+16.2401 	EXP 	text: height = 0.05
+16.2401 	EXP 	text: text = '正確！'
+16.2401 	EXP 	Pile1_2: autoDraw = True
+16.2401 	EXP 	Pile2_2: autoDraw = True
+16.2401 	EXP 	Pile3_2: autoDraw = True
+16.2401 	EXP 	Pile4_2: autoDraw = True
+16.2401 	EXP 	Card_to_Sort_2: autoDraw = True
+16.2401 	EXP 	text: autoDraw = True
+17.1607 	EXP 	New trial (rep=0, index=5): <Trial 5 (5 in rep 0) data={'Drawn_Card_Color': 'Yellow', 'Drawn_Card_Shape': 'Cross', 'Drawn_Card_Count': 3, 'Choice_img': 'imgs/y_x_3.png', 'thisN': 5, 'thisTrialN': 5, 'thisRepN': 0}>
+17.2234 	EXP 	Pile1_2: autoDraw = False
+17.2234 	EXP 	Pile2_2: autoDraw = False
+17.2234 	EXP 	Pile3_2: autoDraw = False
+17.2234 	EXP 	Pile4_2: autoDraw = False
+17.2234 	EXP 	Card_to_Sort_2: autoDraw = False
+17.2234 	EXP 	text: autoDraw = False
+17.2234 	EXP 	Card_to_Sort: image = 'imgs/y_x_3.png'
+17.2234 	EXP 	Pile1: autoDraw = True
+17.2234 	EXP 	Pile2: autoDraw = True
+17.2234 	EXP 	Pile3: autoDraw = True
+17.2234 	EXP 	Pile4: autoDraw = True
+17.2234 	EXP 	Card_to_Sort: autoDraw = True
+18.5458 	DATA 	Mouse: Left button down, pos=(512,403)
+18.6069 	EXP 	Pile1: autoDraw = False
+18.6069 	EXP 	Pile2: autoDraw = False
+18.6069 	EXP 	Pile3: autoDraw = False
+18.6069 	EXP 	Pile4: autoDraw = False
+18.6069 	EXP 	Card_to_Sort: autoDraw = False
+18.6069 	EXP 	Card_to_Sort_2: image = 'imgs/y_x_3.png'
+18.6069 	EXP 	text: text = '正確！'
+18.6069 	EXP 	Pile1_2: autoDraw = True
+18.6069 	EXP 	Pile2_2: autoDraw = True
+18.6069 	EXP 	Pile3_2: autoDraw = True
+18.6069 	EXP 	Pile4_2: autoDraw = True
+18.6069 	EXP 	Card_to_Sort_2: autoDraw = True
+18.6069 	EXP 	text: autoDraw = True
+18.6149 	DATA 	Mouse:  Left button up, pos=(512,403)
+19.5609 	EXP 	New trial (rep=0, index=6): <Trial 6 (6 in rep 0) data={'Drawn_Card_Color': 'Yellow', 'Drawn_Card_Shape': 'Cross', 'Drawn_Card_Count': 1, 'Choice_img': 'imgs/y_x_1.png', 'thisN': 6, 'thisTrialN': 6, 'thisRepN': 0}>
+19.6237 	EXP 	Pile1_2: autoDraw = False
+19.6237 	EXP 	Pile2_2: autoDraw = False
+19.6237 	EXP 	Pile3_2: autoDraw = False
+19.6237 	EXP 	Pile4_2: autoDraw = False
+19.6237 	EXP 	Card_to_Sort_2: autoDraw = False
+19.6237 	EXP 	text: autoDraw = False
+19.6237 	EXP 	Card_to_Sort: image = 'imgs/y_x_1.png'
+19.6237 	EXP 	Pile1: autoDraw = True
+19.6237 	EXP 	Pile2: autoDraw = True
+19.6237 	EXP 	Pile3: autoDraw = True
+19.6237 	EXP 	Pile4: autoDraw = True
+19.6237 	EXP 	Card_to_Sort: autoDraw = True
+20.6290 	DATA 	Mouse: Left button down, pos=(512,403)
+20.6913 	EXP 	Pile1: autoDraw = False
+20.6913 	EXP 	Pile2: autoDraw = False
+20.6913 	EXP 	Pile3: autoDraw = False
+20.6913 	EXP 	Pile4: autoDraw = False
+20.6913 	EXP 	Card_to_Sort: autoDraw = False
+20.6913 	EXP 	Card_to_Sort_2: image = 'imgs/y_x_1.png'
+20.6913 	EXP 	text: text = '正確！'
+20.6913 	EXP 	Pile1_2: autoDraw = True
+20.6913 	EXP 	Pile2_2: autoDraw = True
+20.6913 	EXP 	Pile3_2: autoDraw = True
+20.6913 	EXP 	Pile4_2: autoDraw = True
+20.6913 	EXP 	Card_to_Sort_2: autoDraw = True
+20.6913 	EXP 	text: autoDraw = True
+20.7326 	DATA 	Mouse:  Left button up, pos=(512,403)
+21.6441 	EXP 	New trial (rep=0, index=7): <Trial 7 (7 in rep 0) data={'Drawn_Card_Color': 'Green', 'Drawn_Card_Shape': 'Circle', 'Drawn_Card_Count': 3, 'Choice_img': 'imgs/y_c_3.png', 'thisN': 7, 'thisTrialN': 7, 'thisRepN': 0}>
+21.7234 	EXP 	Pile1_2: autoDraw = False
+21.7234 	EXP 	Pile2_2: autoDraw = False
+21.7234 	EXP 	Pile3_2: autoDraw = False
+21.7234 	EXP 	Pile4_2: autoDraw = False
+21.7234 	EXP 	Card_to_Sort_2: autoDraw = False
+21.7234 	EXP 	text: autoDraw = False
+21.7234 	EXP 	Card_to_Sort: image = 'imgs/y_c_3.png'
+21.7234 	EXP 	Pile1: autoDraw = True
+21.7234 	EXP 	Pile2: autoDraw = True
+21.7234 	EXP 	Pile3: autoDraw = True
+21.7234 	EXP 	Pile4: autoDraw = True
+21.7234 	EXP 	Card_to_Sort: autoDraw = True
+22.4292 	DATA 	Mouse: Left button down, pos=(512,403)
+22.5234 	EXP 	Pile1: autoDraw = False
+22.5234 	EXP 	Pile2: autoDraw = False
+22.5234 	EXP 	Pile3: autoDraw = False
+22.5234 	EXP 	Pile4: autoDraw = False
+22.5234 	EXP 	Card_to_Sort: autoDraw = False
+22.5234 	EXP 	Card_to_Sort_2: image = 'imgs/y_c_3.png'
+22.5234 	EXP 	text: height = 0.05
+22.5234 	EXP 	text: height = 0.05
+22.5234 	EXP 	text: height = 0.05
+22.5234 	EXP 	text: text = '錯誤！'
+22.5234 	EXP 	Pile1_2: autoDraw = True
+22.5234 	EXP 	Pile2_2: autoDraw = True
+22.5234 	EXP 	Pile3_2: autoDraw = True
+22.5234 	EXP 	Pile4_2: autoDraw = True
+22.5234 	EXP 	Card_to_Sort_2: autoDraw = True
+22.5234 	EXP 	text: autoDraw = True
+22.5463 	DATA 	Mouse:  Left button up, pos=(512,403)
+23.4604 	EXP 	New trial (rep=0, index=8): <Trial 8 (8 in rep 0) data={'Drawn_Card_Color': 'Red', 'Drawn_Card_Shape': 'Circle', 'Drawn_Card_Count': 4, 'Choice_img': 'imgs/r_c_4.png', 'thisN': 8, 'thisTrialN': 8, 'thisRepN': 0}>
+23.5401 	EXP 	Pile1_2: autoDraw = False
+23.5401 	EXP 	Pile2_2: autoDraw = False
+23.5401 	EXP 	Pile3_2: autoDraw = False
+23.5401 	EXP 	Pile4_2: autoDraw = False
+23.5401 	EXP 	Card_to_Sort_2: autoDraw = False
+23.5401 	EXP 	text: autoDraw = False
+23.5401 	EXP 	Card_to_Sort: image = 'imgs/r_c_4.png'
+23.5401 	EXP 	Pile1: autoDraw = True
+23.5401 	EXP 	Pile2: autoDraw = True
+23.5401 	EXP 	Pile3: autoDraw = True
+23.5401 	EXP 	Pile4: autoDraw = True
+23.5401 	EXP 	Card_to_Sort: autoDraw = True
+26.7116 	DATA 	Mouse: Left button down, pos=(697,401)
+26.7791 	DATA 	Mouse:  Left button up, pos=(697,402)
+26.7901 	EXP 	Pile1: autoDraw = False
+26.7901 	EXP 	Pile2: autoDraw = False
+26.7901 	EXP 	Pile3: autoDraw = False
+26.7901 	EXP 	Pile4: autoDraw = False
+26.7901 	EXP 	Card_to_Sort: autoDraw = False
+26.7901 	EXP 	Card_to_Sort_2: image = 'imgs/r_c_4.png'
+26.7901 	EXP 	text: text = '錯誤！'
+26.7901 	EXP 	Pile1_2: autoDraw = True
+26.7901 	EXP 	Pile2_2: autoDraw = True
+26.7901 	EXP 	Pile3_2: autoDraw = True
+26.7901 	EXP 	Pile4_2: autoDraw = True
+26.7901 	EXP 	Card_to_Sort_2: autoDraw = True
+26.7901 	EXP 	text: autoDraw = True
+27.7272 	EXP 	New trial (rep=0, index=9): <Trial 9 (9 in rep 0) data={'Drawn_Card_Color': 'Blue', 'Drawn_Card_Shape': 'Triangle', 'Drawn_Card_Count': 1, 'Choice_img': 'imgs/b_t_1.png', 'thisN': 9, 'thisTrialN': 9, 'thisRepN': 0}>
+27.8067 	EXP 	Pile1_2: autoDraw = False
+27.8067 	EXP 	Pile2_2: autoDraw = False
+27.8067 	EXP 	Pile3_2: autoDraw = False
+27.8067 	EXP 	Pile4_2: autoDraw = False
+27.8067 	EXP 	Card_to_Sort_2: autoDraw = False
+27.8067 	EXP 	text: autoDraw = False
+27.8067 	EXP 	Card_to_Sort: image = 'imgs/b_t_1.png'
+27.8067 	EXP 	Pile1: autoDraw = True
+27.8067 	EXP 	Pile2: autoDraw = True
+27.8067 	EXP 	Pile3: autoDraw = True
+27.8067 	EXP 	Pile4: autoDraw = True
+27.8067 	EXP 	Card_to_Sort: autoDraw = True
+29.8300 	DATA 	Mouse: Left button down, pos=(697,389)
+29.9237 	EXP 	Pile1: autoDraw = False
+29.9237 	EXP 	Pile2: autoDraw = False
+29.9237 	EXP 	Pile3: autoDraw = False
+29.9237 	EXP 	Pile4: autoDraw = False
+29.9237 	EXP 	Card_to_Sort: autoDraw = False
+29.9237 	EXP 	Card_to_Sort_2: image = 'imgs/b_t_1.png'
+29.9237 	EXP 	text: height = 0.05
+29.9237 	EXP 	text: height = 0.05
+29.9237 	EXP 	text: height = 0.05
+29.9237 	EXP 	text: text = '正確！'
+29.9237 	EXP 	Pile1_2: autoDraw = True
+29.9237 	EXP 	Pile2_2: autoDraw = True
+29.9237 	EXP 	Pile3_2: autoDraw = True
+29.9237 	EXP 	Pile4_2: autoDraw = True
+29.9237 	EXP 	Card_to_Sort_2: autoDraw = True
+29.9237 	EXP 	text: autoDraw = True
+29.9314 	DATA 	Mouse:  Left button up, pos=(697,389)
+30.8446 	EXP 	New trial (rep=0, index=10): <Trial 10 (10 in rep 0) data={'Drawn_Card_Color': 'Blue', 'Drawn_Card_Shape': 'Triangle', 'Drawn_Card_Count': 4, 'Choice_img': 'imgs/b_t_4.png', 'thisN': 10, 'thisTrialN': 10, 'thisRepN': 0}>
+30.9236 	EXP 	Pile1_2: autoDraw = False
+30.9236 	EXP 	Pile2_2: autoDraw = False
+30.9236 	EXP 	Pile3_2: autoDraw = False
+30.9236 	EXP 	Pile4_2: autoDraw = False
+30.9236 	EXP 	Card_to_Sort_2: autoDraw = False
+30.9236 	EXP 	text: autoDraw = False
+30.9236 	EXP 	Card_to_Sort: image = 'imgs/b_t_4.png'
+30.9236 	EXP 	Pile1: autoDraw = True
+30.9236 	EXP 	Pile2: autoDraw = True
+30.9236 	EXP 	Pile3: autoDraw = True
+30.9236 	EXP 	Pile4: autoDraw = True
+30.9236 	EXP 	Card_to_Sort: autoDraw = True
+33.5311 	DATA 	Keypress: escape
+33.6135 	EXP 	Card Sorting Test: status = STOPPED
+33.6208 	EXP 	Pile1: autoDraw = False
+33.6208 	EXP 	Pile2: autoDraw = False
+33.6208 	EXP 	Pile3: autoDraw = False
+33.6208 	EXP 	Pile4: autoDraw = False
+33.6208 	EXP 	Card_to_Sort: autoDraw = False
+33.6260 	EXP 	Card Sorting Test: status = STOPPED
+33.6380 	INFO 	saved data to 'D:\\期中實驗_WCST\\data/008_Card Sorting Test_2026-04-16_10h58.05.922.csv'
+33.6426 	INFO 	saved data to D:\期中實驗_WCST\data/008_Card Sorting Test_2026-04-16_10h58.05.922.psydat
+34.3242 	DEBUG 	Saving data for Card Sorting Test ExperimentHandler

@@ -1,0 +1,4 @@
+Participant,n_trials,Accuracy_%,Total_Correct,Total_Errors,Categories_Completed,Trials_to_1st_Category,Perseverative_Errors,NonPerseverative_Errors,Persev_Rate_%,Failures_to_Maintain_Set,Mean_RT_s,RT_Correct_s,RT_Error_s,RT_Color_Rule_s,RT_Shape_Rule_s,RT_Count_Rule_s
+003,64,82.8,53,11,9,5,10,1,90.9,1,1.581,1.561,1.678,1.386,1.618,1.756
+004,64,73.4,47,17,8,6,12,5,70.6,1,2.002,1.823,2.497,2.015,2.051,1.945
+008,64,76.6,49,15,8,5,12,3,80.0,0,2.524,2.194,3.603,2.879,2.445,2.207

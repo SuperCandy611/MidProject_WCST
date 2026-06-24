@@ -1,0 +1,154 @@
+6.6151 	INFO 	Loaded monitor calibration from ['2025_08_14 16:20']
+6.8064 	EXP 	Created window1 = Window(allowGUI=True, allowStencil=False, autoLog=True, backendConf=UNKNOWN, backgroundFit=<method-wrapper '__getattribute__' of attributeSetter object at 0x0000016E5CAAD5E0>, backgroundImage=<method-wrapper '__getattribute__' of attributeSetter object at 0x0000016E5CAAD580>, bitsMode=UNKNOWN, blendMode='avg', bpc=(8, 8, 8), color=array([0, 0, 0]), colorSpace='rgb', depthBits=8, fullscr=False, gamma=None, gammaErrorPolicy='raise', infoMsg=UNKNOWN, lms=UNKNOWN, monitor=<psychopy.monitors.calibTools.Monitor object at 0x0000016E61EB9A00>, multiSample=False, name='window1', numSamples=2, pos=[880.0, 420.0], screen=0, size=array([800, 600]), stencilBits=0, stereo=False, title='PsychoPy', units='height', useFBO=True, useRetina=False, viewOri=0.0, viewPos=None, viewScale=None, waitBlanking=True, winType='pyglet')
+6.8064 	EXP 	window1: backgroundImage = ''
+6.8064 	EXP 	window1: backgroundFit = 'none'
+6.8118 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+6.8130 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+6.8141 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+6.8153 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+6.8164 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+6.8175 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+6.8186 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+6.8194 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+6.8201 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+6.8208 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+6.8218 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+6.8229 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+6.8238 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+6.8250 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+6.8259 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+6.8270 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+6.8280 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+6.8289 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+6.8299 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+6.8309 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+6.8320 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+6.8330 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+6.8339 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+6.8349 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+6.8359 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+6.8368 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+6.8379 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+6.8386 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+6.8388 	DEBUG 	Uploading Texture Font fontname to graphics card
+6.8404 	DEBUG 	Upload of Texture Font fontname complete
+6.8446 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+6.8457 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+6.8458 	DEBUG 	Uploading Texture Font fontname to graphics card
+6.8462 	DEBUG 	Upload of Texture Font fontname complete
+6.8558 	WARNING 	launchHubServer: If using the iohub mouse or eyetracker devices, fullScr should be True.
+8.8761 	INFO 	keyboard.Keyboard is using iohub backend.
+8.8761 	INFO 	keyboard.Keyboard is using iohub backend.
+8.8761 	EXP 	Card Sorting Test: status = STARTED
+8.9492 	EXP 	Created text_norm = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Microsoft JhengHei Bold', fontFiles=[], height=0.1, italic=False, languageStyle='LTR', name='text_norm', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text=str(...), units='norm', win=Window(...), wrapWidth=1.8)
+9.0432 	EXP 	Created Pile_1 = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, image='C:/Users/Candy/Downloads/R1.png', interpolate=True, mask=None, maskParams=None, name='Pile_1', opacity=1, ori=0.0, pos=array([-0.25,  0.25]), size=array([0.25, 0.25]), texRes=128.0, units='height', win=Window(...))
+0.1496 	INFO 	Keyboard events cleared
+0.1494 	EXP 	text_norm: autoDraw = True
+8.3221 	DATA 	KeyPress:  
+8.3396 	EXP 	text_norm: autoDraw = False
+8.3396 	EXP 	Pile_1: autoDraw = True
+11.0935 	DATA 	Mouse: Left button down, pos=(268,444)
+11.2106 	DATA 	Mouse:  Left button up, pos=(268,444)
+11.7284 	DATA 	Mouse: Left button down, pos=(253,443)
+11.8436 	DATA 	Mouse:  Left button up, pos=(253,443)
+12.2608 	DATA 	Mouse: Left button down, pos=(253,443)
+12.3607 	DATA 	Mouse:  Left button up, pos=(253,443)
+12.5443 	DATA 	Mouse: Left button down, pos=(253,443)
+12.6285 	DATA 	Mouse:  Left button up, pos=(253,443)
+12.8945 	DATA 	Mouse: Left button down, pos=(253,443)
+12.9959 	DATA 	Mouse:  Left button up, pos=(253,443)
+13.3114 	DATA 	Mouse: Left button down, pos=(463,462)
+13.3960 	DATA 	Mouse:  Left button up, pos=(463,462)
+13.8631 	DATA 	Mouse: Left button down, pos=(215,455)
+13.9483 	DATA 	Mouse:  Left button up, pos=(215,455)
+14.2145 	DATA 	Mouse: Left button down, pos=(173,504)
+14.3128 	DATA 	Mouse:  Left button up, pos=(173,504)
+14.5960 	DATA 	Mouse: Left button down, pos=(199,527)
+14.6806 	DATA 	Mouse:  Left button up, pos=(199,527)
+14.9796 	DATA 	Mouse: Left button down, pos=(267,488)
+15.0629 	DATA 	Mouse:  Left button up, pos=(267,488)
+15.3309 	DATA 	Mouse: Left button down, pos=(219,504)
+15.3965 	DATA 	Mouse:  Left button up, pos=(219,504)
+15.6133 	DATA 	Mouse: Left button down, pos=(205,444)
+15.6969 	DATA 	Mouse:  Left button up, pos=(205,444)
+15.8637 	DATA 	Mouse: Left button down, pos=(268,400)
+15.9318 	DATA 	Mouse:  Left button up, pos=(268,400)
+16.1637 	DATA 	Mouse: Left button down, pos=(303,399)
+16.2473 	DATA 	Mouse:  Left button up, pos=(303,399)
+16.4475 	DATA 	Mouse: Left button down, pos=(306,455)
+16.5489 	DATA 	Mouse:  Left button up, pos=(306,456)
+16.7150 	DATA 	Mouse: Left button down, pos=(263,489)
+16.7987 	DATA 	Mouse:  Left button up, pos=(262,489)
+16.9977 	DATA 	Mouse: Left button down, pos=(207,443)
+17.0645 	DATA 	Mouse:  Left button up, pos=(207,442)
+17.2479 	DATA 	Mouse: Left button down, pos=(236,433)
+17.3483 	DATA 	Mouse:  Left button up, pos=(236,433)
+17.5316 	DATA 	Mouse: Left button down, pos=(234,389)
+17.6152 	DATA 	Mouse:  Left button up, pos=(234,389)
+17.8837 	DATA 	Mouse: Left button down, pos=(198,385)
+17.9663 	DATA 	Mouse:  Left button up, pos=(198,385)
+18.1988 	DATA 	Mouse: Left button down, pos=(199,465)
+18.2832 	DATA 	Mouse:  Left button up, pos=(199,465)
+18.5675 	DATA 	Mouse: Left button down, pos=(241,496)
+18.6509 	DATA 	Mouse:  Left button up, pos=(252,492)
+18.8503 	DATA 	Mouse: Left button down, pos=(302,463)
+18.9159 	DATA 	Mouse:  Left button up, pos=(305,454)
+19.0997 	DATA 	Mouse: Left button down, pos=(316,396)
+19.1841 	DATA 	Mouse:  Left button up, pos=(315,396)
+19.3998 	DATA 	Mouse: Left button down, pos=(251,444)
+19.4832 	DATA 	Mouse:  Left button up, pos=(251,444)
+20.2843 	DATA 	Mouse: Left button down, pos=(251,444)
+20.3504 	DATA 	Mouse:  Left button up, pos=(251,444)
+20.5173 	DATA 	Mouse: Left button down, pos=(251,444)
+20.6187 	DATA 	Mouse:  Left button up, pos=(251,444)
+20.7186 	DATA 	Mouse: Left button down, pos=(251,444)
+20.8009 	DATA 	Mouse:  Left button up, pos=(251,444)
+24.8712 	DATA 	Mouse: Left button down, pos=(251,444)
+24.9054 	DATA 	Mouse:  Left button up, pos=(251,444)
+25.0050 	DATA 	Mouse: Left button down, pos=(251,444)
+25.1049 	DATA 	Mouse:  Left button up, pos=(251,444)
+25.2046 	DATA 	Mouse: Left button down, pos=(251,444)
+25.2714 	DATA 	Mouse:  Left button up, pos=(251,444)
+25.9730 	DATA 	Mouse: Left button down, pos=(251,444)
+26.0722 	DATA 	Mouse:  Left button up, pos=(251,444)
+26.1398 	DATA 	Mouse: Left button down, pos=(251,444)
+26.2055 	DATA 	Mouse:  Left button up, pos=(251,444)
+26.3225 	DATA 	Mouse: Left button down, pos=(251,444)
+26.3889 	DATA 	Mouse:  Left button up, pos=(251,444)
+26.4726 	DATA 	Mouse: Left button down, pos=(251,444)
+26.5569 	DATA 	Mouse:  Left button up, pos=(251,444)
+26.6223 	DATA 	Mouse: Left button down, pos=(251,444)
+26.6900 	DATA 	Mouse:  Left button up, pos=(251,444)
+27.3066 	DATA 	Mouse: Left button down, pos=(341,55)
+27.4082 	DATA 	Mouse:  Left button up, pos=(341,55)
+27.6568 	DATA 	Mouse: Left button down, pos=(636,237)
+27.7401 	DATA 	Mouse:  Left button up, pos=(637,238)
+27.9237 	DATA 	Mouse: Left button down, pos=(684,406)
+28.0247 	DATA 	Mouse:  Left button up, pos=(674,437)
+28.1749 	DATA 	Mouse: Left button down, pos=(334,549)
+28.2575 	DATA 	Mouse:  Left button up, pos=(309,548)
+28.3747 	DATA 	Mouse: Left button down, pos=(189,555)
+28.4576 	DATA 	Mouse:  Left button up, pos=(175,546)
+28.6079 	DATA 	Mouse: Left button down, pos=(58,517)
+28.6911 	DATA 	Mouse:  Left button up, pos=(58,512)
+28.8579 	DATA 	Mouse: Left button down, pos=(223,494)
+28.9419 	DATA 	Mouse:  Left button up, pos=(223,494)
+29.1248 	DATA 	Mouse: Left button down, pos=(245,439)
+29.1914 	DATA 	Mouse:  Left button up, pos=(248,431)
+29.3250 	DATA 	Mouse: Left button down, pos=(272,385)
+29.3916 	DATA 	Mouse:  Left button up, pos=(272,385)
+29.4920 	DATA 	Mouse: Left button down, pos=(292,380)
+29.5582 	DATA 	Mouse:  Left button up, pos=(292,380)
+29.9098 	DATA 	Mouse: Left button down, pos=(661,313)
+29.9921 	DATA 	Mouse:  Left button up, pos=(662,313)
+30.1931 	DATA 	Mouse: Left button down, pos=(681,156)
+30.2756 	DATA 	Mouse:  Left button up, pos=(681,154)
+30.4091 	DATA 	Mouse: Left button down, pos=(711,83)
+30.4768 	DATA 	Mouse:  Left button up, pos=(711,83)
+31.1106 	DATA 	Keypress: escape
+31.1778 	EXP 	Card Sorting Test: status = STOPPED
+31.1918 	EXP 	Pile_1: autoDraw = False
+31.1930 	EXP 	Card Sorting Test: status = STOPPED
+31.2043 	INFO 	saved data to 'C:\\Users\\Candy\\Downloads\\data/003_Card Sorting Test_2026-04-15_14h58.53.268.csv'
+31.2050 	INFO 	saved data to C:\Users\Candy\Downloads\data/003_Card Sorting Test_2026-04-15_14h58.53.268.psydat
+31.6317 	DEBUG 	Saving data for Card Sorting Test ExperimentHandler
